@@ -1,5 +1,8 @@
 # SentinelLab AI
 
+[![Testes automatizados](https://github.com/kauaronaldoneves-dotcom/SentinelLab-AI/actions/workflows/tests.yml/badge.svg)](https://github.com/kauaronaldoneves-dotcom/SentinelLab-AI/actions/workflows/tests.yml)
+
+
 Mini-SIEM educacional em Python para analisar eventos de autenticação, detectar padrões de falha, enriquecer alertas e apoiar investigações SOC com dashboard Streamlit e IA Groq.
 
 > **Escopo:** projeto de laboratório e portfólio, não um SIEM empresarial ou serviço de monitoramento em produção. Os exemplos incluídos são sintéticos; recomendações da IA devem ser revisadas por um analista.
@@ -53,7 +56,7 @@ Detalhes por módulo estão em [docs/architecture.md](docs/architecture.md).
 ## Instalação no Linux
 
 ```bash
-git clone https://github.com/<usuario>/SentinelLab-AI.git
+git clone https://github.com/kauaronaldoneves-dotcom/SentinelLab-AI.git
 cd SentinelLab-AI
 python -m venv .venv
 source .venv/bin/activate
