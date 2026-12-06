@@ -1,0 +1,59 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Distribution and packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments and secrets
+.env
+.env.*
+!.env.example
+.venv/
+env/
+venv/
+ENV/
+.streamlit/secrets.toml
+
+# Local IDE configuration
+.vscode/
+
+# Runtime data and temporary files
+alertas.json
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.sentinel-ingest-*
+
+# Local logs are excluded by default; the checked-in sample is synthetic.
+*.log
+!eventos.log
+
+# OS metadata
+.DS_Store
+Thumbs.db
